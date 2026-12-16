@@ -1,0 +1,7 @@
+*.zip
+/entregas_listas_lab_programacao_2026_2.xlsx
+.vscode/
+__pycache__/
+/trabalho 6/
+/trabalho 5/apresentacao_analise_dados_pandas.pdf
+/trabalho 5/introducao_ao_pandas.pdf

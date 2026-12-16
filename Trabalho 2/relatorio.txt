@@ -1,0 +1,19 @@
+Total de linhas: 5
+
+Total de palavras: 9
+
+Total de palavras distintas: 6
+
+Palavras mais frequentes (frequencia 3):
+- qwe
+
+10 Palavras mais frequentes:
+#1 (frequencia 3):
+- qwe
+#2 (frequencia 2):
+- q
+#3 (frequencia 1):
+- sqweq
+- e
+- qwee
+- ew
